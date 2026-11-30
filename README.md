@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="https://githubusercontent.com" width="35" />
-</p>
+<h3 align="center">
+  👋
+</h3>
+
+
 
 Je suis Umm-Habibah. Je suis construit des applications web avec **Symfony** :black_small_square: **PHP** et **Java** :black_small_square: **Spring Boot** :black_small_square: **Angular**. <br/>
 <p align="center">
