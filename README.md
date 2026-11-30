@@ -28,7 +28,7 @@
 
 <br/>
 
-<p style="font-size:9px">
-  
-    Icônes : [Skill Icons](https://github.com/tandpfun/skill-icons)
+<p align="left">
+  <sub>Icônes : <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
 </p>
+
