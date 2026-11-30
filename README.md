@@ -1,19 +1,24 @@
-Hello, Je suis Habibah. Je suis construit des applications web avec **Symfony** · **PHP**, **Java/Spring Boot** · **Angular**. <br/>
-[Voir mon CV](https://docs.google.com/document/d/1TFQQkFp7LM43vlQsRLdjzhnfCo0_uwsQpkz-KVaSihQ/edit?usp=sharing)
+:wave: je suis Umm-Habibah. Je suis construit des applications web avec **Symfony** :black_small_square: **PHP** et **Java** :black_small_square: **Spring Boot** :black_small_square: **Angular**. <br/>
+<p align="center">
+  <a href="https://docs.google.com/document/d/1TFQQkFp7LM43vlQsRLdjzhnfCo0_uwsQpkz-KVaSihQ/edit?usp=sharing">Voir mon CV</a>
+</p>
+
 
 |![Github Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=habibahdev&theme=dracula)|![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=habibahdev&theme=dracula)|
 |-----|-----|
 
 ## Projets récents
 
-1. [ShareTrips](https://github.com/habibahdev/share-trips) (Symfony)
+1. [ShareTrips - Web](https://github.com/habibahdev/share-trips) (Symfony)
     - ShareTrips est une plateforme de covoiturage
-2. [SpringApp](https://github.com/habibahdev/springapp) (Java, Spring Boot, Angular)
-    - Boutique en ligne avec assistance IA
-3. [API Social](https://github.com/habibahdev/social-api) (Symfony)
-    - API REST d'un réseau social (poster, commenter, liker)
-4. [AppShop](https://github.com/habibahdev/appshop) (Symfony)
-    - Boutique en ligne 
+2. [ShareTrips - API](https://github.com/habibahdev/sharetrips-api) (Symfony, API Platform)
+    - API REST de la plateforme ShareTrips - Web
+3. [SpringApp](https://github.com/habibahdev/springapp) (Java, Spring Boot, Angular)
+    - Boutique en ligne avec assistance conversationnel IA
+4. [Fleet Management](https://github.com/habibahdev/fleet-management) (Java, Spring Boot)
+    - Fleet Management est une application microservice de gestion de flotte de véhicule
+5. [AppShop](https://github.com/habibahdev/appshop) (Symfony)
+    - AppShop est une boutique en ligne
 
 ## Technos & Outils
 
@@ -22,7 +27,8 @@ Hello, Je suis Habibah. Je suis construit des applications web avec **Symfony** 
 </a>
 
 <br/>
-<p style="font-size:9px">
 
-  Icônes : [Skill Icons](https://github.com/tandpfun/skill-icons)
+<p style="font-size:9px">
+  
+    Icônes : [Skill Icons](https://github.com/tandpfun/skill-icons)
 </p>
