@@ -6,10 +6,11 @@
 
 Je suis Umm-Habibah. Je suis construit des applications web avec **Symfony** :black_small_square: **PHP** et **Java** :black_small_square: **Spring Boot** :black_small_square: **Angular**. <br/>
 <p align="center">
-  <a href="https://jsdelivr.net">
+  <a href="./doc/CV_Umm-Habibah_Ouattara.pdf">
     Voir mon CV
   </a>
 </p>
+
 
 
 
