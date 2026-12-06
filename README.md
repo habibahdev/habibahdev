@@ -33,7 +33,7 @@ Je suis Umm-Habibah. Je suis construit des applications web avec **Symfony** :bl
 ## Technos & Outils
 
 <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=git,bootstrap,css,dotnet,docker,github,githubactions,html,java,latex,mysql,php,postgres,symfony,spring,angular,tailwind,vscode,postman,py," />
+      <img src="https://skillicons.dev/icons?i=git,bootstrap,css,dotnet,docker,github,githubactions,html,java,latex,mysql,php,postgres,symfony,spring,angular,tailwind,vscode,postman,py,jenkins,kafka" />
 </a>
 
 <br/>
