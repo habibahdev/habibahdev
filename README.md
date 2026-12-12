@@ -25,9 +25,7 @@ Je suis Umm-Habibah. Je suis construit des applications web avec **Symfony** :bl
     - API REST de la plateforme ShareTrips - Web
 3. [SpringApp](https://github.com/habibahdev/springapp) (Java, Spring Boot, Angular)
     - Boutique en ligne avec assistance conversationnel IA
-4. [Fleet Management](https://github.com/habibahdev/fleet-management) (Java, Spring Boot)
-    - Fleet Management est une application microservice de gestion de flotte de véhicule
-5. [AppShop](https://github.com/habibahdev/appshop) (Symfony)
+4. [AppShop](https://github.com/habibahdev/appshop) (Symfony)
     - AppShop est une boutique en ligne
 
 ## Technos & Outils
