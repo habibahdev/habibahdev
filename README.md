@@ -23,10 +23,8 @@ Je suis Umm-Habibah. Je suis construit des applications web avec **Symfony** :bl
     - ShareTrips est une plateforme de covoiturage
 2. [ShareTrips - API](https://github.com/habibahdev/sharetrips-api) (Symfony, API Platform)
     - API REST de la plateforme ShareTrips - Web
-3. [SpringApp](https://github.com/habibahdev/springapp) (Java, Spring Boot, Angular)
-    - Boutique en ligne avec assistance conversationnel IA
-4. [AppShop](https://github.com/habibahdev/appshop) (Symfony)
-    - AppShop est une boutique en ligne
+3. [DocsIA](https://github.com/habibahdev/docsia) (Java, Spring Boot, Angular)
+    - Chat conversationnel pour expliquer, trouver de la documentation
 
 ## Technos & Outils
 
